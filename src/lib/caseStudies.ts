@@ -547,6 +547,104 @@ export const caseStudies: CaseStudy[] = [
       { iconName: "Lightbulb", label: "IMPACT", value: "Proof of concept" },
     ],
   },
+  {
+    slug: "trust-check",
+    image: "/images/case-studies/trust-check.png",
+    title: "Turning a Trust Model into a Four-Minute Self-Check",
+    subtitle:
+      "To help leaders see where they stand on trust before they ask their team to change.",
+    description:
+      "A free self-check that rates 11 everyday trust cues, places a leader in Build, Grow, or Sustain, and gives tips for that stage. Built as a static page that stores nothing and sends nothing.",
+    sections: [
+      {
+        heading: "Problem Statement",
+        body: "Every leadership course says to build trust. Almost none of them tell a leader whether they have it. Someone can read about psychological safety for an hour and still not know whether their own team would tell them they were getting something wrong. Without that answer the advice stays general, and a leader who is about to ask for a change has no way to judge whether the team will go along with it.",
+      },
+      {
+        heading: "Solution",
+        body: "Trust Check asks a leader to rate 11 everyday cues across four areas: knowing my team, telling me difficult things, joining in with ideas and questions, and admitting mistakes and asking for help. The total out of 44 places them in Build, Grow, or Sustain, and each stage has its own tips. An optional planner takes the change they are planning, weighs how much it affects the team, and says whether to go ahead, create it together, or build trust first. It takes about four minutes.",
+      },
+      {
+        heading: "How It Is Built",
+        body: "One static page. No framework, no backend, no analytics. Answers are held in the browser and nothing is sent anywhere, which is why the footer can say so plainly. Results download as a PDF so a leader can compare the next time they take it.",
+      },
+      {
+        heading: "What the Data Shows",
+        body: "Trust Check ran live at an ATD session on 17 November 2026. Thirty-seven people joined the session activity and thirty answered at least one prompt. Nineteen took the Trust Check and reported where they landed: eleven in Grow, eight in Sustain. Nobody landed in Build, in a room where twenty-one of the twenty-six who answered said they currently lead people. The room also wrote 45 specific ways to build trust, twenty-three for Build, eleven for Grow and eleven for Sustain, including \"be willing to say I don't know\" and \"do not come in like a bull in a china shop.\"",
+      },
+      {
+        heading: "What Is Still Open",
+        body: "One sitting only shows where a group starts. Trust Check is designed to be taken again after 30 to 90 days, and comparing the two takes is the only way to see whether a stage moves. That second set of data does not exist yet.",
+      },
+    ],
+    gallery: {
+      heading: "Inside the tool",
+      items: [
+        {
+          src: "/images/case-studies/gallery/trust-check/01-welcome.png",
+          thumb: "/images/case-studies/gallery/trust-check/01-welcome-thumb.png",
+          alt: "The Trust Check opening screen asking whether your team would tell you if you were getting something wrong",
+          caption: "The opening question, and the four-minute promise.",
+          width: 1280, height: 900,
+          thumbWidth: 640, thumbHeight: 450,
+        },
+        {
+          src: "/images/case-studies/gallery/trust-check/02-three-stages.png",
+          thumb: "/images/case-studies/gallery/trust-check/02-three-stages-thumb.png",
+          alt: "The three stages explained: Build, Grow and Sustain",
+          caption: "The three stages a score can land in: Build, Grow, Sustain.",
+          width: 1280, height: 900,
+          thumbWidth: 640, thumbHeight: 450,
+        },
+        {
+          src: "/images/case-studies/gallery/trust-check/03-rating-a-cue.png",
+          thumb: "/images/case-studies/gallery/trust-check/03-rating-a-cue-thumb.png",
+          alt: "Rating cue 1 of 11 from Rarely to Almost always",
+          caption: "One of the 11 cues, rated from Rarely to Almost always.",
+          width: 1280, height: 900,
+          thumbWidth: 640, thumbHeight: 450,
+        },
+        {
+          src: "/images/case-studies/gallery/trust-check/04-your-stage.png",
+          thumb: "/images/case-studies/gallery/trust-check/04-your-stage-thumb.png",
+          alt: "A result of 28 out of 44, placing this take in the Grow band",
+          caption: "The result: a score out of 44 and the stage it falls in.",
+          width: 1280, height: 900,
+          thumbWidth: 640, thumbHeight: 450,
+        },
+        {
+          src: "/images/case-studies/gallery/trust-check/05-all-eleven-cues.png",
+          thumb: "/images/case-studies/gallery/trust-check/05-all-eleven-cues-thumb.png",
+          alt: "All 11 cues broken out by area with the rating given to each",
+          caption: "Every cue broken out, so a low score points at something specific.",
+          width: 1280, height: 900,
+          thumbWidth: 640, thumbHeight: 450,
+        },
+        {
+          src: "/images/case-studies/gallery/trust-check/06-planner.png",
+          thumb: "/images/case-studies/gallery/trust-check/06-planner-thumb.png",
+          alt: "The optional planner weighing a planned change against the Grow stage",
+          caption: "The optional planner weighs the change you want against your stage.",
+          width: 1280, height: 900,
+          thumbWidth: 640, thumbHeight: 450,
+        },
+        {
+          src: "/images/case-studies/gallery/trust-check/07-tips.png",
+          thumb: "/images/case-studies/gallery/trust-check/07-tips-thumb.png",
+          alt: "Four tips written for the Grow stage, with a watch-out panel",
+          caption: "Tips written for the stage you are in, not general advice.",
+          width: 1280, height: 900,
+          thumbWidth: 640, thumbHeight: 450,
+        },
+      ],
+    },
+    liveLink: { label: "Take the Trust Check", href: "/trust-check/" },
+    metaItems: [
+      { iconName: "User", label: "ROLE", value: "Designer & Developer" },
+      { iconName: "Clock", label: "TIMELINE", value: "1 week, spec to live session" },
+      { iconName: "TrendingUp", label: "IMPACT", value: "Run live with 37 leaders at ATD" },
+    ],
+  },
 ];
 
 export function getCaseStudy(slug: string): CaseStudy | undefined {
