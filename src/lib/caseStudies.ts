@@ -623,8 +623,8 @@ export const caseStudies: CaseStudy[] = [
         {
           src: "/images/case-studies/gallery/trust-check/06-planner.png",
           thumb: "/images/case-studies/gallery/trust-check/06-planner-thumb.png",
-          alt: "The optional planner weighing a planned change against the Grow stage",
-          caption: "The optional planner weighs the change you want against your stage.",
+          alt: "The optional planner comparing a planned change against the Grow stage",
+          caption: "The optional planner compares a planned change against your stage.",
           width: 1280, height: 900,
           thumbWidth: 640, thumbHeight: 450,
         },
