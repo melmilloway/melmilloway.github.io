@@ -1,6 +1,5 @@
 const speakingEvents = [
   "DevLearn 2026, Las Vegas, November 2026",
-  "Learning Leadership 2026, Las Vegas, November 2026",
   "iSpring L&D Leadership Series, New York, September 2026",
   "Articuland 2026, Orlando, September 2026",
   "ATD 2026, May 2026",
