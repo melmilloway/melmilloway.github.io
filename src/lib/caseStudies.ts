@@ -554,15 +554,15 @@ export const caseStudies: CaseStudy[] = [
     subtitle:
       "To help leaders see where they stand on trust before they ask their team to change.",
     description:
-      "A free self-check that rates 11 everyday trust cues, places a leader in Build, Grow, or Sustain, and gives tips for that stage. Built as a static page that stores nothing and sends nothing.",
+      "A free self-check. A leader rates 11 everyday trust cues and gets a stage back: Build, Grow or Sustain, each with its own tips. One static page that stores nothing and sends nothing.",
     sections: [
       {
         heading: "Problem Statement",
-        body: "Every leadership course says to build trust. Almost none of them tell a leader whether they have it. Someone can read about psychological safety for an hour and still not know whether their own team would tell them they were getting something wrong. Without that answer the advice stays general, and a leader who is about to ask for a change has no way to judge whether the team will go along with it.",
+        body: "A leader can read about psychological safety for an hour and still not know whether their own team would tell them they were getting something wrong. I built Trust Check so they could answer that about their own team in four minutes. A leader who announces a change without knowing will find out how much trust they had when the team does not go along with it.",
       },
       {
         heading: "Solution",
-        body: "Trust Check asks a leader to rate 11 everyday cues across four areas: knowing my team, telling me difficult things, joining in with ideas and questions, and admitting mistakes and asking for help. The total out of 44 places them in Build, Grow, or Sustain, and each stage has its own tips. An optional planner takes the change they are planning, weighs how much it affects the team, and says whether to go ahead, create it together, or build trust first. It takes about four minutes.",
+        body: "Trust Check asks a leader to rate 11 everyday cues across four areas: knowing my team, telling me difficult things, joining in with ideas and questions, and admitting mistakes and asking for help. The total out of 44 places them in Build, Grow, or Sustain, and each stage has its own tips. An optional planner asks what change they are planning and how much it affects the team. It returns one of three answers: go ahead, create it together, or build trust first. The whole thing takes about four minutes.",
       },
       {
         heading: "How It Is Built",
@@ -570,11 +570,11 @@ export const caseStudies: CaseStudy[] = [
       },
       {
         heading: "What the Data Shows",
-        body: "Trust Check ran live at an ATD session on 17 November 2026. Thirty-seven people joined the session activity and thirty answered at least one prompt. Nineteen took the Trust Check and reported where they landed: eleven in Grow, eight in Sustain. Nobody landed in Build, in a room where twenty-one of the twenty-six who answered said they currently lead people. The room also wrote 45 specific ways to build trust, twenty-three for Build, eleven for Grow and eleven for Sustain, including \"be willing to say I don't know\" and \"do not come in like a bull in a china shop.\"",
+        body: "Trust Check ran live at an ATD session on 17 November 2026. Thirty-seven people joined the session activity and 30 answered at least one prompt. Nineteen took the Trust Check and reported their stage: 11 in Grow, 8 in Sustain. Nobody was in Build, and 21 of the 26 who answered said they currently lead people. The room wrote 45 specific ways to build trust: 23 for Build, 11 for Grow, 11 for Sustain. Two of them were \"be willing to say I don't know\" and \"do not come in like a bull in a china shop.\"",
       },
       {
         heading: "What Is Still Open",
-        body: "One sitting only shows where a group starts. Trust Check is designed to be taken again after 30 to 90 days, and comparing the two takes is the only way to see whether a stage moves. That second set of data does not exist yet.",
+        body: "Trust Check is built to be taken again after 30 to 90 days, and comparing the two takes is the only way to see whether a stage moves. That second set of data does not exist yet, so this one session shows where a group starts and nothing about whether it improved.",
       },
     ],
     gallery: {
@@ -592,7 +592,7 @@ export const caseStudies: CaseStudy[] = [
           src: "/images/case-studies/gallery/trust-check/02-three-stages.png",
           thumb: "/images/case-studies/gallery/trust-check/02-three-stages-thumb.png",
           alt: "The three stages explained: Build, Grow and Sustain",
-          caption: "The three stages a score can land in: Build, Grow, Sustain.",
+          caption: "The three stages a total places you in: Build, Grow, Sustain.",
           width: 1280, height: 900,
           thumbWidth: 640, thumbHeight: 450,
         },
