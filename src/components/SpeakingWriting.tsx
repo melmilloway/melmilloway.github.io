@@ -15,6 +15,7 @@ const speakingEvents = [
 ];
 
 import Image from "next/image";
+import Link from "next/link";
 import AnimatedHeading from "./AnimatedHeading";
 
 export default function SpeakingWriting() {
@@ -142,7 +143,13 @@ export default function SpeakingWriting() {
             <p className="font-sans text-ink/80 text-[16px] leading-relaxed mb-4">
               Named a Guild Master by The Learning Guild at DevLearn 2026. The
               award goes to members who have contributed to the community
-              consistently, in both the amount and the quality of what they share.
+              consistently, in both the amount and the quality of what they share.{" "}
+              <Link
+                href="/guild-master"
+                className="no-underline text-purple underline decoration-purple underline-offset-4 hover:text-purple-medium transition-colors"
+              >
+                Watch the award presentation.
+              </Link>
             </p>
             <p className="font-sans text-ink/80 text-[16px] leading-relaxed mb-4">
               One of{" "}
