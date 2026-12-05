@@ -41,15 +41,9 @@ export default function GuildMasterPage() {
           Speaking &amp; Writing
         </Link>
 
-        <p
-          className="font-sans text-[13px] font-semibold tracking-[0.14em] uppercase text-purple mb-3"
-          style={{ animation: "fadeIn 0.5s cubic-bezier(0.22,1,0.36,1) 0.1s both" }}
-        >
-          The Learning Guild &middot; DevLearn 2026
-        </p>
         <h1
           className="font-serif text-ink text-[40px] md:text-[52px] leading-tight tracking-[-0.02em] mb-4"
-          style={{ animation: "fadeIn 0.5s cubic-bezier(0.22,1,0.36,1) 0.18s both" }}
+          style={{ animation: "fadeIn 0.5s cubic-bezier(0.22,1,0.36,1) 0.1s both" }}
         >
           Guild Master 2026
         </h1>
